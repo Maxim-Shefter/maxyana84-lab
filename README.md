@@ -1,4 +1,11 @@
-## Hi there 👋
+# Hi there, I'm Maxim Shefter 👋
+
+### 🚀 Junior DevOps & Cloud Engineer
+Passionate about automating infrastructure, building CI/CD pipelines, and containerizing applications.
+
+- 🛠️ **Tech Stack:** Linux (Bash), Docker, Nginx, Python (Flask), Git/GitHub Actions, SQL
+- 🔭 **Current Focus:** AWS Deployments, Infrastructure as Code, Kubernetes
+- 📫 **LinkedIn:** [maxim-shefter](https://www.linkedin.com/in/maxim-shefter-5805ba55/)## Hi there 👋
 
 <!--
 **maxyana84-lab/maxyana84-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
