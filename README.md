@@ -1,23 +1,24 @@
 # Hi there, I'm Maxim Shefter 👋
 
 ### 🚀 Junior DevOps & Cloud Engineer
-Passionate about automating infrastructure, building CI/CD pipelines, and containerizing applications.
+Passionate about automating infrastructure, building CI/CD pipelines, containerizing applications, and cloud orchestration.
 
-- 🛠️ **Tech Stack:** Linux (Bash), Docker, Nginx, Python (Flask), Git/GitHub Actions, SQL
-- 🔭 **Current Focus:** AWS Deployments, Infrastructure as Code, Kubernetes
-- 📫 **LinkedIn:** [maxim-shefter](https://www.linkedin.com/in/maxim-shefter-5805ba55/)
+---
 
-<!--
-**maxyana84-lab/maxyana84-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Tech Stack
+* **Cloud & IaC:** AWS (EC2, ALB, VPC, IAM), Terraform
+* **Containers & Web:** Docker, Nginx
+* **OS & Scripting:** Linux, Bash, Python (Flask)
+* **Databases:** SQL
+* **CI/CD & Version Control:** Git, GitHub Actions
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+* 🔹 **[aws-alb-automation-cli](https://github.com/maxyana84-lab/aws-alb-automation-cli)** — Automated AWS Application Load Balancer deployment with path-based routing via Bash & AWS CLI.
+* 🔹 **[aws-alb-asg-terraform](https://github.com/maxyana84-lab/aws-alb-asg-terraform)** — Infrastructure as Code (IaC) for AWS ALB & Auto Scaling Groups using Terraform.
+* 🔹 **[flask-mysql-docker-app](https://github.com/maxyana84-lab/flask-mysql-docker-app)** — Containerized multi-container Web & DB application using Docker.
+
+---
+
+📫 **LinkedIn:** [maxim-shefter](https://www.linkedin.com/in/maxim-shefter)
