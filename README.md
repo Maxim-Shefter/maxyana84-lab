@@ -1,6 +1,6 @@
 # Hi there, I'm Maxim Shefter 👋
 
-### 🚀 Junior DevOps & Cloud Engineer
+### 🚀 DevOps & Cloud Engineer
 Passionate about automating infrastructure, building CI/CD pipelines, containerizing applications, and cloud orchestration.
 
 ---
