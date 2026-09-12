@@ -7,12 +7,12 @@ Passionate about automating infrastructure, building CI/CD pipelines, containeri
 ---
 
 ### 🛠️ Tech Stack
-* **Cloud & IaC:** AWS (EC2, ALB, VPC, IAM), Terraform
-* **Containers & Web:** Docker, Nginx
-* **OS & Scripting:** Linux, Bash, Python (Flask)
-* **Databases:** SQL
-* **CI/CD & Version Control:** Git, GitHub Actions
-
+* **Cloud and IaC:** AWS (EC2, ALB, VPC, IAM, RDS, S3), Terraform
+* **Containers and Orchestration:** Docker, Kubernetes (EKS)
+* **CI/CD and Automation:** Jenkins, Ansible, Git, GitHub Actions
+* **OS and Scripting:** Linux, Bash, Python (Flask), PowerShell
+* **Databases:** PostgreSQL, Oracle, SQL
+* **Monitoring and Web:** Prometheus, Nginx
 ---
 
 ### 📌 Featured Projects
