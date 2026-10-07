@@ -16,6 +16,8 @@ Passionate about automating infrastructure, building CI/CD pipelines, containeri
 ---
 
 ### 📌 Featured Projects
+- 🤖 **[ops-bot](https://github.com/maxyana84-lab/ops-bot)** — Telegram alerting bot for Prometheus Alertmanager with health checks, Docker, Kubernetes manifests and a full CI pipeline (tests, image build, Trivy scan)
+- 💼 **[job-bot](https://github.com/maxyana84-lab/job-bot)** — Telegram bot with a daily DevOps job digest and application follow-up reminders
 * 🔹 **[aws-alb-automation-cli](https://github.com/maxyana84-lab/aws-alb-automation-cli)** — Automated AWS Application Load Balancer deployment with path-based routing via Bash & AWS CLI.
 * 🔹 **[aws-alb-asg-terraform](https://github.com/maxyana84-lab/aws-alb-asg-terraform)** — Infrastructure as Code (IaC) for AWS ALB & Auto Scaling Groups using Terraform.
 * 🔹 **[flask-mysql-docker-app](https://github.com/maxyana84-lab/flask-mysql-docker-app)** — Containerized multi-container Web & DB application using Docker.
