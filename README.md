@@ -7,21 +7,22 @@ Passionate about automating infrastructure, building CI/CD pipelines, containeri
 ---
 
 ### 🛠️ Tech Stack
-* **Cloud and IaC:** AWS (EC2, ALB, VPC, IAM, RDS, S3), Terraform
+* **Cloud and IaC:** AWS (EC2, ALB, VPC, IAM, RDS, S3), GCP (GKE), Terraform
 * **Containers and Orchestration:** Docker, Kubernetes (EKS), Helm, eksctl
 * **CI/CD and Automation:** Jenkins, Ansible, Git, GitHub Actions
 * **OS and Scripting:** Linux, Bash, Python (Flask), PowerShell
 * **Databases:** PostgreSQL, Oracle, SQL
-* **Monitoring and Web:** Prometheus, Nginx
+* **Monitoring and Web:** Prometheus, Grafana, Nginx
 ---
 
 ### 📌 Featured Projects
-- 🤖 **[ops-bot](https://github.com/maxyana84-lab/ops-bot)** — Telegram alerting bot for Prometheus Alertmanager with health checks, Docker, Kubernetes manifests and a full CI pipeline (tests, image build, Trivy scan)
-- 💼 **[job-bot](https://github.com/maxyana84-lab/job-bot)** — Telegram bot with a daily DevOps job digest and application follow-up reminders
-* 🔹 **[aws-alb-automation-cli](https://github.com/maxyana84-lab/aws-alb-automation-cli)** — Automated AWS Application Load Balancer deployment with path-based routing via Bash & AWS CLI.
-* 🔹 **[aws-alb-asg-terraform](https://github.com/maxyana84-lab/aws-alb-asg-terraform)** — Infrastructure as Code (IaC) for AWS ALB & Auto Scaling Groups using Terraform.
-* 🔹 **[flask-mysql-docker-app](https://github.com/maxyana84-lab/flask-mysql-docker-app)** — Containerized multi-container Web & DB application using Docker.
-* 🔹 **[aws-rds-postgresql-setup](https://github.com/maxyana84-lab/aws-rds-postgresql-setup)** — Amazon RDS PostgreSQL infrastructure setup, multi-AZ VPC networking, and systematic connectivity troubleshooting.
+* ☸️ **[eks-production-stack](https://github.com/Maxim-Shefter/eks-production-stack)** — Three-tier app on AWS EKS: Helmfile, Karpenter, External Secrets, Prometheus and Grafana.
+* 🏗️ **[aui-devops-service](https://github.com/Maxim-Shefter/aui-devops-service)** — GKE platform built with Terraform: Traefik, Jenkins pipelines on dynamic Kubernetes agents, HTTPS and monitoring.
+* 🔄 **[helm-kubernetes-demo](https://github.com/Maxim-Shefter/helm-kubernetes-demo)** — Blue-green and canary releases with Helm; CI counts failed requests during release and rollback.
+* 🔍 **[eks-ingress-debug-exercise](https://github.com/Maxim-Shefter/eks-ingress-debug-exercise)** — Eight faults in a broken EKS Ingress setup, traced and fixed on a live cluster.
+* 🤖 **[ops-bot](https://github.com/Maxim-Shefter/ops-bot)** — Telegram alerting bot for Prometheus Alertmanager, with health checks, Kubernetes manifests and CI.
+* 💼 **[job-bot](https://github.com/Maxim-Shefter/job-bot)** — Telegram bot with a daily DevOps job digest and follow-up reminders.
+
 ---
 
 📫 **LinkedIn:** [maxim-shefter](https://www.linkedin.com/in/maxim-shefter)
